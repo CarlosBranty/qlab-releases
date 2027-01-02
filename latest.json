@@ -1,39 +1,35 @@
 {
-  "version": "0.7.0-46",
+  "version": "0.7.0-47",
   "notes": "Descarga el instalador para tu plataforma.",
-  "pub_date": "2027-01-02T06:48:47.917Z",
+  "pub_date": "2027-01-02T07:24:35.758Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUblNOYlZwRmlTUjF1dUpLYTlnRUt0SEVmckZvcHQvc3M5Ty9NM29jNmRDRENtSmUzNnd6QmYvMUdxTFNlTnFKQTJlMko0TVFENit0NXBFcnJHeHZzZ0tmTmJrcHFJbkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODcyNTA1CWZpbGU6UWxhYiBQT1NfMC43LjAtNDZfeDY0LXNldHVwLmV4ZQpJaVd6UTRGV1JabDlCelBZTEk3WlFna3VFaEZ1aXBXaFkrU1I3eDFnZm04U0M5aXJUZjFHQ2l1NC9uRTFkNEtGVU43cEo2VU5uZUY3QytCZ2k2SkhDdz09Cg==",
-      "url": "https://github.com/CarlosBranty/qlab-releases/releases/download/v0.7.0-46/Qlab.POS_0.7.0-46_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUblNOYlZwRmlTUjY0bWx5bXVOcXlyRFVIUThpMkdCeVdFOEhUbXRCN3VlRWE0ZlVWekZFQnZuT3JqQzljbDJBeE9MeTIzVnFzbFlLSk8zbk1vblduWXJjVVZvcTRGZUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc0NjU3CWZpbGU6UWxhYiBQT1NfMC43LjAtNDdfeDY0LXNldHVwLmV4ZQprcDQ4UW42NjIvWmtNOEdHTG10N3dlOXVOblYzVXM5bWFUQjhVb1orSnc2enR6QVdQMVloSVFoTkVGY1owWFUxU3J1Mi9vQ1JHekhwYlJBTkdxK3JDdz09Cg==",
+      "url": "https://github.com/CarlosBranty/qlab-releases/releases/download/v0.7.0-47/Qlab.POS_0.7.0-47_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUblNOYlZwRmlTUjF1dUpLYTlnRUt0SEVmckZvcHQvc3M5Ty9NM29jNmRDRENtSmUzNnd6QmYvMUdxTFNlTnFKQTJlMko0TVFENit0NXBFcnJHeHZzZ0tmTmJrcHFJbkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODcyNTA1CWZpbGU6UWxhYiBQT1NfMC43LjAtNDZfeDY0LXNldHVwLmV4ZQpJaVd6UTRGV1JabDlCelBZTEk3WlFna3VFaEZ1aXBXaFkrU1I3eDFnZm04U0M5aXJUZjFHQ2l1NC9uRTFkNEtGVU43cEo2VU5uZUY3QytCZ2k2SkhDdz09Cg==",
-      "url": "https://github.com/CarlosBranty/qlab-releases/releases/download/v0.7.0-46/Qlab.POS_0.7.0-46_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUblNOYlZwRmlTUjY0bWx5bXVOcXlyRFVIUThpMkdCeVdFOEhUbXRCN3VlRWE0ZlVWekZFQnZuT3JqQzljbDJBeE9MeTIzVnFzbFlLSk8zbk1vblduWXJjVVZvcTRGZUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc0NjU3CWZpbGU6UWxhYiBQT1NfMC43LjAtNDdfeDY0LXNldHVwLmV4ZQprcDQ4UW42NjIvWmtNOEdHTG10N3dlOXVOblYzVXM5bWFUQjhVb1orSnc2enR6QVdQMVloSVFoTkVGY1owWFUxU3J1Mi9vQ1JHekhwYlJBTkdxK3JDdz09Cg==",
+      "url": "https://github.com/CarlosBranty/qlab-releases/releases/download/v0.7.0-47/Qlab.POS_0.7.0-47_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUblNOYlZwRmlTUjEraEpLY2FhZU4rdkxhUmdWZ2hXY05La2Z6S21KQ3c4VnBsaXdHZ3VKRUMzZXRkcUhmY2ZMUWlkcXJPUW5oRENhWVpOcERKRjU3dDljYmNVZ0ZUZVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODcyNTA1CWZpbGU6UWxhYiBQT1NfMC43LjAtNDZfeDY0X2VuLVVTLm1zaQpVS0NaaFl2MFhVc0pBZzJUQng3YUhLOFhoeGZOMFdMMUpDK2RNVkZzaVdEM1BYWnkrVExPbVFLV0dGZWRJcWlEMHkyWEt4SlB4RTllT3RuYjFQVjNEdz09Cg==",
-      "url": "https://github.com/CarlosBranty/qlab-releases/releases/download/v0.7.0-46/Qlab.POS_0.7.0-46_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUblNOYlZwRmlTUit0N1ZnUTBUWE82bFMxNFJibjVoUlg2VGcyNERrbU5oeVZoV1pPT2pXVnpuaFdmWWV3MmZUcnFjaGJaQ2RidzRDR29NRmpEb3FBcUlRd25WVG4wN0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc0NjU3CWZpbGU6UWxhYiBQT1NfMC43LjAtNDdfeDY0X2VuLVVTLm1zaQp1YjFrT2V0cW1nVmgxalFqanNSd1d1RC80MTBxVWtVSHMxcmphTG15WnhsMWVTc0lPNXA2SWdldnA3c1Bhck9OT29YRmVwRDBldGE5TmZ4cGhwTlpDQT09Cg==",
+      "url": "https://github.com/CarlosBranty/qlab-releases/releases/download/v0.7.0-47/Qlab.POS_0.7.0-47_x64_en-US.msi"
     },
     "android-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUblNOYlZwRmlTUjEyRGlaYzc3Q21oU1JidWErR2hwWHd0THJMZ1VyVGZvVXhqVjhMQ1Z1MW9ldVBhKzlWUytTcjJzRGlzbjVvOGc1VDBYWTlPZ3pDckh0c0pDcUVOU3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODczNDYzCWZpbGU6UWxhYi5QT1NfMC43LjAtNDZfdW5pdmVyc2FsLmFwawo4RERqaVBnVk12d09VRVZYd3dLODhoYWJoRGtiV1Rhd1RDZUt3T1VOSVdlVU9vdUx1OEU1RFFPZzhwNlpDME16Rll1VlZWNW9yem9sNGFrRHQ3ZlpDdz09Cg==",
-      "url": "https://github.com/CarlosBranty/qlab-releases/releases/download/v0.7.0-46/Qlab.POS_0.7.0-46_universal.apk"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUblNOYlZwRmlTUnp4S3VxMExZeWcrME1TSU4xODlEUTFHUE5MaGJaSGwxemNyY2czeEM4aG5md013cy8vNk96M2I3ZWV5ZVQrRHdTcFUyRW9FU3UvNE1OV21aWmlUaWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc1NjY2CWZpbGU6UWxhYi5QT1NfMC43LjAtNDdfdW5pdmVyc2FsLmFwawpiaUFrdk5KZUtEUThmZktYS21KT2Q2cDdvbWZ2blBTYlFva1pBSEVNTXUzcjVCSDBzbFhoeEJjajZmWDZhTnFyK2ZsUGt6UDJ1dkQyNndvajB0Z3RBUT09Cg==",
+      "url": "https://github.com/CarlosBranty/qlab-releases/releases/download/v0.7.0-47/Qlab.POS_0.7.0-47_universal.apk"
     },
     "android-armv7": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUblNOYlZwRmlTUjEyRGlaYzc3Q21oU1JidWErR2hwWHd0THJMZ1VyVGZvVXhqVjhMQ1Z1MW9ldVBhKzlWUytTcjJzRGlzbjVvOGc1VDBYWTlPZ3pDckh0c0pDcUVOU3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODczNDYzCWZpbGU6UWxhYi5QT1NfMC43LjAtNDZfdW5pdmVyc2FsLmFwawo4RERqaVBnVk12d09VRVZYd3dLODhoYWJoRGtiV1Rhd1RDZUt3T1VOSVdlVU9vdUx1OEU1RFFPZzhwNlpDME16Rll1VlZWNW9yem9sNGFrRHQ3ZlpDdz09Cg==",
-      "url": "https://github.com/CarlosBranty/qlab-releases/releases/download/v0.7.0-46/Qlab.POS_0.7.0-46_universal.apk"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUblNOYlZwRmlTUnp4S3VxMExZeWcrME1TSU4xODlEUTFHUE5MaGJaSGwxemNyY2czeEM4aG5md013cy8vNk96M2I3ZWV5ZVQrRHdTcFUyRW9FU3UvNE1OV21aWmlUaWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc1NjY2CWZpbGU6UWxhYi5QT1NfMC43LjAtNDdfdW5pdmVyc2FsLmFwawpiaUFrdk5KZUtEUThmZktYS21KT2Q2cDdvbWZ2blBTYlFva1pBSEVNTXUzcjVCSDBzbFhoeEJjajZmWDZhTnFyK2ZsUGt6UDJ1dkQyNndvajB0Z3RBUT09Cg==",
+      "url": "https://github.com/CarlosBranty/qlab-releases/releases/download/v0.7.0-47/Qlab.POS_0.7.0-47_universal.apk"
     },
     "android-i686": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUblNOYlZwRmlTUjEyRGlaYzc3Q21oU1JidWErR2hwWHd0THJMZ1VyVGZvVXhqVjhMQ1Z1MW9ldVBhKzlWUytTcjJzRGlzbjVvOGc1VDBYWTlPZ3pDckh0c0pDcUVOU3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODczNDYzCWZpbGU6UWxhYi5QT1NfMC43LjAtNDZfdW5pdmVyc2FsLmFwawo4RERqaVBnVk12d09VRVZYd3dLODhoYWJoRGtiV1Rhd1RDZUt3T1VOSVdlVU9vdUx1OEU1RFFPZzhwNlpDME16Rll1VlZWNW9yem9sNGFrRHQ3ZlpDdz09Cg==",
-      "url": "https://github.com/CarlosBranty/qlab-releases/releases/download/v0.7.0-46/Qlab.POS_0.7.0-46_universal.apk"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUblNOYlZwRmlTUnp4S3VxMExZeWcrME1TSU4xODlEUTFHUE5MaGJaSGwxemNyY2czeEM4aG5md013cy8vNk96M2I3ZWV5ZVQrRHdTcFUyRW9FU3UvNE1OV21aWmlUaWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc1NjY2CWZpbGU6UWxhYi5QT1NfMC43LjAtNDdfdW5pdmVyc2FsLmFwawpiaUFrdk5KZUtEUThmZktYS21KT2Q2cDdvbWZ2blBTYlFva1pBSEVNTXUzcjVCSDBzbFhoeEJjajZmWDZhTnFyK2ZsUGt6UDJ1dkQyNndvajB0Z3RBUT09Cg==",
+      "url": "https://github.com/CarlosBranty/qlab-releases/releases/download/v0.7.0-47/Qlab.POS_0.7.0-47_universal.apk"
     },
     "android-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUblNOYlZwRmlTUjEyRGlaYzc3Q21oU1JidWErR2hwWHd0THJMZ1VyVGZvVXhqVjhMQ1Z1MW9ldVBhKzlWUytTcjJzRGlzbjVvOGc1VDBYWTlPZ3pDckh0c0pDcUVOU3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODczNDYzCWZpbGU6UWxhYi5QT1NfMC43LjAtNDZfdW5pdmVyc2FsLmFwawo4RERqaVBnVk12d09VRVZYd3dLODhoYWJoRGtiV1Rhd1RDZUt3T1VOSVdlVU9vdUx1OEU1RFFPZzhwNlpDME16Rll1VlZWNW9yem9sNGFrRHQ3ZlpDdz09Cg==",
-      "url": "https://github.com/CarlosBranty/qlab-releases/releases/download/v0.7.0-46/Qlab.POS_0.7.0-46_universal.apk"
-    },
-    "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUblNOYlZwRmlTUjVrb1pSdTNiTG8xVTJwdFlGRkJiek9hbmEwV2JGcm1jNnNJOU14Ky9TaDN2cW5YVWNOdXFlZnZhZ3AvZnhkQnBycjVsU1lzOWNTZlN6VGFaVnJSSFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODcyMzg1CWZpbGU6UWxhYiBQT1NfMC43LjAtNDZfYW1kNjQuQXBwSW1hZ2UKbjVmMndTNDhKbUp2d1FQQ2VLY0ZJaGUxMmQyem94M0NIMit5a1NxZExEVnVybytaTkFOK2RTdlpIZElEa0NSL1lWVTRjMWFpQzQ1ZkRIZTZ5QVdPRGc9PQo=",
-      "url": "https://github.com/CarlosBranty/qlab-releases/releases/download/v0.7.0-46/Qlab.POS_0.7.0-46_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUblNOYlZwRmlTUnp4S3VxMExZeWcrME1TSU4xODlEUTFHUE5MaGJaSGwxemNyY2czeEM4aG5md013cy8vNk96M2I3ZWV5ZVQrRHdTcFUyRW9FU3UvNE1OV21aWmlUaWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc1NjY2CWZpbGU6UWxhYi5QT1NfMC43LjAtNDdfdW5pdmVyc2FsLmFwawpiaUFrdk5KZUtEUThmZktYS21KT2Q2cDdvbWZ2blBTYlFva1pBSEVNTXUzcjVCSDBzbFhoeEJjajZmWDZhTnFyK2ZsUGt6UDJ1dkQyNndvajB0Z3RBUT09Cg==",
+      "url": "https://github.com/CarlosBranty/qlab-releases/releases/download/v0.7.0-47/Qlab.POS_0.7.0-47_universal.apk"
     }
   }
 }
