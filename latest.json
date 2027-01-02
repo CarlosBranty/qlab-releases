@@ -30,6 +30,10 @@
     "android-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUblNOYlZwRmlTUjEyRGlaYzc3Q21oU1JidWErR2hwWHd0THJMZ1VyVGZvVXhqVjhMQ1Z1MW9ldVBhKzlWUytTcjJzRGlzbjVvOGc1VDBYWTlPZ3pDckh0c0pDcUVOU3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODczNDYzCWZpbGU6UWxhYi5QT1NfMC43LjAtNDZfdW5pdmVyc2FsLmFwawo4RERqaVBnVk12d09VRVZYd3dLODhoYWJoRGtiV1Rhd1RDZUt3T1VOSVdlVU9vdUx1OEU1RFFPZzhwNlpDME16Rll1VlZWNW9yem9sNGFrRHQ3ZlpDdz09Cg==",
       "url": "https://github.com/CarlosBranty/qlab-releases/releases/download/v0.7.0-46/Qlab.POS_0.7.0-46_universal.apk"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUblNOYlZwRmlTUjVrb1pSdTNiTG8xVTJwdFlGRkJiek9hbmEwV2JGcm1jNnNJOU14Ky9TaDN2cW5YVWNOdXFlZnZhZ3AvZnhkQnBycjVsU1lzOWNTZlN6VGFaVnJSSFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODcyMzg1CWZpbGU6UWxhYiBQT1NfMC43LjAtNDZfYW1kNjQuQXBwSW1hZ2UKbjVmMndTNDhKbUp2d1FQQ2VLY0ZJaGUxMmQyem94M0NIMit5a1NxZExEVnVybytaTkFOK2RTdlpIZElEa0NSL1lWVTRjMWFpQzQ1ZkRIZTZ5QVdPRGc9PQo=",
+      "url": "https://github.com/CarlosBranty/qlab-releases/releases/download/v0.7.0-46/Qlab.POS_0.7.0-46_amd64.AppImage"
     }
   }
 }
